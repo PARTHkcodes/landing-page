@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Space Weather Story Adventure</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e0f7fa;
+      color: #004d40;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #00796b;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+    }
+    main {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+    h1, h2 {
+      color: #004d40;
+    }
+    .character, .chapter {
+      background: white;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #004d40;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+    a {
+      color: #00695c;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Space Weather Story Adventure</h1>
+  <p>Learn how the Sun's energy travels to Earth and impacts our world!</p>
+</header>
+
+<main>
+  <section>
+    <h2>About Space Weather</h2>
+    <p>Space weather means changes in the space environment caused by the Sun. These changes, like solar flares and coronal mass ejections (CMEs), can affect our GPS, radios, power grids, and create beautiful auroras in the sky.</p>
+  </section>
+
+  <section class="character">
+    <h2>Meet the Characters</h2>
+    <h3>Leo the Farmer</h3>
+    <p>Leo uses a high-tech tractor that drives itself with GPS. When a solar storm hits, Leo’s GPS starts acting strange!</p>
+    <h3>Corwin the CME</h3>
+    <p>Corwin is a bubbly cloud of particles from the Sun sent flying toward Earth after a big solar “burp.” His trip affects many people down here!</p>
+  </section>
+
+  <section class="chapter">
+    <h2>The Story</h2>
+    <h3>Chapter 1: A Normal Day</h3>
+    <p>Leo happily plows his fields while Corwin chills on the Sun, waiting for his big adventure.</p>
+    <h3>Chapter 2: The Sun’s Burp</h3>
+    <p>The Sun sneezes! Corwin zooms toward Earth as Leo’s GPS starts to glitch.</p>
+    <h3>Chapter 3: Arrival and Wonder</h3>
+    <p>Corwin reaches Earth, creating dazzling auroras. Leo learns about space weather and how it helped create the amazing light show.</p>
+  </section>
+
+  <section>
+    <h2>Resources</h2>
+    <ul>
+      <li><a href="https://www.nasa.gov/spaceweather" target="_blank" rel="noopener">NASA Space Weather</a></li>
+      <li><a href="https://www.space.com/33765-solar-flares.html" target="_blank" rel="noopener">What Are Solar Flares?</a></li>
+      <li><a href="https://www.nasa.gov/mission_pages/sunearth/spaceweather/index.html" target="_blank" rel="noopener">Learn More About Space Weather from NASA</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 Space Weather Story Adventure. All rights reserved.
+</footer>
+
+</body>
+</html
